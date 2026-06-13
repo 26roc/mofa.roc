@@ -1,0 +1,17 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#eef3f8}
+header{background:linear-gradient(135deg,#003366,#0056b3);color:#fff;padding:30px}
+.logo{display:flex;align-items:center;gap:20px}
+.logo img{width:80px;border-radius:8px}
+nav{background:#fff;padding:15px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+nav a{text-decoration:none;color:#003366;margin-right:20px;font-weight:bold}
+.container{max-width:1200px;margin:40px auto;padding:20px}
+.card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.country-header{display:flex;justify-content:space-between;margin-bottom:20px}
+.country-name{font-size:32px;font-weight:bold;color:#003366}
+.badge{background:#22c55e;color:#fff;padding:8px 16px;border-radius:999px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.info-box{background:#f8fafc;padding:15px;border-left:4px solid #0056b3;border-radius:10px}
+.info-title{color:#666}
+.info-value{font-size:20px;font-weight:bold}
